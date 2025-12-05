@@ -1,0 +1,133 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar com limite de largura */
+.navbar {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+/* Container principal com limite de largura */
+.main-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo-box {
+  background: #005bff;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  background: #e8d4ff;
+  border-radius: 50%;
+  border: 2px solid #c49bff;
+}
+
+.profile-initials {
+  color: #7c3aed;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Grid de summary cards - mobile first */
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.summary-card,
+.transactions-card {
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+}
+
+.transaction-item p {
+  font-size: 15px;
+}
+
+hr {
+  margin: 10px 0;
+  opacity: 0.2;
+}
+
+/* Tablet - 2 colunas */
+@media (min-width: 576px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .summary-grid .summary-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+/* Desktop - 3 colunas em linha */
+@media (min-width: 768px) {
+  .summary-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .summary-grid .summary-card:last-child {
+    grid-column: auto;
+  }
+  
+  .transaction-item p {
+    font-size: 16px;
+  }
+  
+  .transactions-card .card-body {
+    padding: 24px;
+  }
+}
+
+/* Desktop grande - mais espaçamento */
+@media (min-width: 992px) {
+  .main-container {
+    padding: 0 30px;
+  }
+  
+  .nav-container {
+    padding: 0 30px;
+  }
+  
+  .summary-grid {
+    gap: 24px;
+  }
+  
+  .summary-card h4 {
+    font-size: 1.75rem;
+  }
+}
+
+/* Mobile pequeno */
+@media (max-width: 480px) {
+  .logo-box {
+    font-size: 18px;
+    padding: 5px 12px;
+  }
+  
+  .transaction-item p {
+    font-size: 14px;
+  }
+  
+  .main-container {
+    padding: 0 16px;
+  }
+}
